@@ -1,0 +1,6 @@
+# Node.js
+.env
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+package-lock.jsongit
